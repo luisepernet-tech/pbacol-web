@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#1B2D6B" name="theme-color"/>
+<meta content="Pernet Business Advisors: asesoría empresarial, financiera y tributaria en Barranquilla, Colombia. Estrategia, finanzas y crecimiento." name="description"/>
+<title>Pernet Business Advisors | Estrategia, Finanzas y Crecimiento</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --navy:#1B2D6B; --navy-deep:#111B3D; --blue:#263B78;
+      --paper:#FFFFFF; --mist:#F2F4F8; --ink:#172039;
+      --muted:#687187; --line:rgba(24,38,83,.14);
+      --serif:"Cormorant Garamond",Georgia,serif; --sans:"DM Sans",Arial,sans-serif;
+      --container:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none} button,input,textarea,select{font:inherit}
+    .container{width:min(var(--container),calc(100% - 64px));margin-inline:auto}
+    .brand{display:inline-flex;align-items:center;min-width:190px}
+    .brand-logo{display:block;width:190px;height:auto;max-height:62px;object-fit:contain;object-position:left center}
+    .footer-logo{width:225px;filter:brightness(0) invert(1);opacity:.95}
+    .eyebrow{display:inline-flex;align-items:center;gap:12px;color:#52679D;font-size:10px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:27px;height:1px;background:#52679D}
+    h1,h2,h3,.serif{font-family:var(--serif);font-weight:500}
+    h1,h2,h3,p{margin-top:0}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:14px;min-height:52px;padding:0 23px;border:1px solid var(--navy);background:var(--navy);color:white;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:.22s ease;cursor:pointer}
+    .btn:hover{background:transparent;color:var(--navy)}
+    .btn-outline{background:transparent;color:var(--navy)}
+    .btn-outline:hover{background:var(--navy);color:white}
+    .arrow{font-size:17px;line-height:0}
+    .site-header{position:sticky;z-index:20;top:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:26px}
+    .nav-links{display:flex;align-items:center;gap:25px}
+    .nav-links a{color:#46506A;font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;transition:color .2s}
+    .nav-links a:hover{color:#7589C0}
+    .nav-cta{min-height:42px;padding-inline:17px;font-size:9px}
+    .menu-toggle{display:none;border:0;background:none;color:var(--navy);font-size:25px;cursor:pointer}
+    .hero{position:relative;isolation:isolate;overflow:hidden;min-height:650px;display:flex;align-items:center;background-color:var(--navy-deep);background-image:linear-gradient(90deg,rgba(13,24,54,.97) 0%,rgba(13,24,54,.88) 35%,rgba(13,24,54,.36) 68%,rgba(13,24,54,.08) 100%),url("img/pba-01.webp");background-size:cover;background-position:center 52%;color:white}
+    .hero:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgba(12,22,48,.22),transparent 42%)}
+    .hero:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:1px;background:rgba(255,255,255,.18)}
+    .hero-ornament{display:none}
+    .hero-content{position:relative;z-index:2;max-width:700px;padding:110px 0 115px}
+    .hero .eyebrow{color:#B9C6E6}.hero .eyebrow:before{background:#B9C6E6}
+    .hero h1{max-width:720px;margin:27px 0 23px;font-size:clamp(60px,7.2vw,91px);line-height:.88;letter-spacing:-.035em}
+    .hero h1 em{color:#B9C6E6;font-style:italic}
+    .hero-copy{max-width:530px;color:rgba(255,255,255,.76);font-size:14px;line-height:1.95}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:36px}
+    .hero .btn{border-color:white;background:white;color:var(--navy)}
+    .hero .btn:hover{background:transparent;color:white}
+    .hero .btn-outline{border-color:rgba(255,255,255,.45);background:transparent;color:white}
+    .hero .btn-outline:hover{border-color:white;background:white;color:var(--navy)}
+    .hero-note{margin-top:55px;color:rgba(255,255,255,.58);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+    .hero-note span{color:#B9C6E6;padding:0 8px}
+    .hero-index{position:absolute;z-index:2;bottom:35px;right:max(32px,calc((100% - var(--container))/2));color:rgba(255,255,255,.45);font:14px var(--serif);letter-spacing:.16em}
+    .intro-strip{border-bottom:1px solid var(--line);background:var(--mist)}
+    .strip-inner{min-height:104px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+    .strip-phrase{color:var(--navy);font:500 25px var(--serif)}
+    .strip-phrase span{color:#52679D;padding:0 8px;font-size:15px}
+    .strip-caption{color:var(--muted);font-size:9px;letter-spacing:.14em;text-transform:uppercase;text-align:right}
+    section{padding:112px 0}
+    .section-heading{max-width:680px;margin-bottom:54px}
+    .section-heading h2{margin:18px 0 15px;color:var(--navy);font-size:clamp(43px,5vw,64px);line-height:.94;letter-spacing:-.02em}
+    .section-heading p{max-width:570px;margin-bottom:0;color:var(--muted);font-size:13px;line-height:1.95}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .service-card{min-height:320px;padding:34px 32px 35px 0;position:relative}
+    .service-card+.service-card{padding-left:32px;border-left:1px solid var(--line)}
+    .service-no{color:#6378AE;font:500 15px var(--serif);letter-spacing:.1em}
+    .service-rule{width:36px;height:1px;margin:28px 0 23px;background:#6378AE}
+    .service-card h3{margin-bottom:15px;color:var(--navy);font-size:36px;line-height:.98}
+    .service-card p{min-height:75px;margin-bottom:25px;color:var(--muted);font-size:12px;line-height:1.9}
+    .text-link{display:inline-flex;align-items:center;gap:12px;color:var(--navy);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .text-link span{color:#6378AE;font-size:17px;transition:transform .2s}
+    .text-link:hover span{transform:translateX(5px)}
+    .why{background:var(--mist)}
+    .why-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:stretch}
+    .why-copy{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:490px;padding:42px;background-color:var(--navy-deep);background-image:linear-gradient(90deg,rgba(13,24,54,.94),rgba(13,24,54,.78)),url("img/pba-02.webp");background-size:cover;background-position:center;color:white}
+    .why-copy .eyebrow{color:#D8E0F2}.why-copy .eyebrow:before{background:#D8E0F2}
+    .why-copy h2{margin:18px 0 23px;color:white;font-size:clamp(44px,4.8vw,62px);line-height:.94;letter-spacing:-.025em}
+    .why-copy p{max-width:410px;color:rgba(255,255,255,.78);font-size:13px;line-height:1.95}
+    .why-quote{margin-top:28px;padding:18px 0 18px 22px;border-left:2px solid #B9C6E6;color:white;font:italic 23px var(--serif)}
+    .why-list{border-top:1px solid var(--line)}
+    .why-item{display:grid;grid-template-columns:45px 1fr;gap:18px;padding:25px 0;border-bottom:1px solid var(--line)}
+    .why-item .num{color:#6378AE;font:500 17px var(--serif)}
+    .why-item h3{margin:0 0 7px;color:var(--navy);font-size:26px}
+    .why-item p{max-width:460px;margin:0;color:var(--muted);font-size:12px;line-height:1.85}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+    .process-card{padding-top:23px;border-top:1px solid #6378AE}
+    .process-card .step{color:#6378AE;font:500 15px var(--serif)}
+    .process-card h3{margin:23px 0 11px;color:var(--navy);font-size:29px}
+    .process-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}
+    .portal{padding:0;background:#E9EDF5;color:var(--navy)}
+    .portal-inner{min-height:310px;display:flex;align-items:center;justify-content:space-between;gap:45px;padding-block:72px}
+    .portal-copy{max-width:650px}.portal h2{margin:18px 0 13px;font-size:clamp(45px,5vw,62px);line-height:.94;letter-spacing:-.02em}
+    .portal p{max-width:560px;margin:0;color:#59647D;font-size:13px;line-height:1.9}
+    .portal .btn{flex-shrink:0;background:var(--navy);border-color:var(--navy);color:white}
+    .portal .btn:hover{background:transparent;color:var(--navy)}
+    .contact-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:100px}
+    .contact-info h2{margin:18px 0 20px;color:var(--navy);font-size:clamp(46px,5vw,64px);line-height:.92}
+    .contact-info>p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.9}
+    .contact-detail{margin-top:35px;padding-top:22px;border-top:1px solid var(--line)}
+    .contact-detail small{display:block;margin-bottom:7px;color:#6378AE;font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    .contact-detail strong{color:var(--navy);font:500 23px var(--serif)}
+    .contact-detail p{margin:5px 0 0;color:var(--muted);font-size:11px}
+    .contact-form{padding:35px;background:var(--mist)}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .field{margin-bottom:19px}.field label{display:block;margin-bottom:8px;color:var(--navy);font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .field input,.field textarea,.field select{width:100%;padding:13px 0;border:0;border-bottom:1px solid rgba(24,38,83,.25);border-radius:0;outline:none;background:transparent;color:var(--ink);font-size:12px}
+    .field input:focus,.field textarea:focus,.field select:focus{border-color:#6378AE}
+    .field textarea{min-height:90px;resize:vertical}.contact-form .btn{margin-top:5px}
+    .form-note{margin:14px 0 0;color:var(--muted);font-size:10px;line-height:1.6}
+    footer{background:#101A3A;color:white}
+    .footer-main{display:flex;justify-content:space-between;gap:40px;padding:45px 0}
+    .footer-brand p{max-width:280px;margin:18px 0 0;color:rgba(255,255,255,.58);font-size:11px;line-height:1.8}
+    .footer-links{display:flex;flex-wrap:wrap;align-content:flex-start;gap:17px 25px;max-width:460px}
+    .footer-links a{color:rgba(255,255,255,.75);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+    .footer-links a:hover{color:#B9C6E6}
+    .footer-bottom{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid rgba(255,255,255,.13);color:rgba(255,255,255,.42);font-size:9px;letter-spacing:.06em}
+    .whatsapp{position:fixed;z-index:30;right:24px;bottom:24px;width:56px;height:56px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:#1B8C62;color:white;box-shadow:0 8px 24px rgba(20,30,70,.2);transition:transform .2s}
+    .whatsapp:hover{transform:translateY(-3px)}.whatsapp svg{width:23px;height:23px;fill:currentColor}
+    @media(max-width:980px){.nav-links{gap:14px}.nav-links a{font-size:8px}.nav-cta{display:none}.hero-ornament{right:-2%;opacity:.55}.why-layout{gap:45px}.contact-layout{gap:50px}}
+    @media(max-width:720px){
+      .container{width:min(100% - 40px,var(--container))}.nav{min-height:72px}.brand-logo{width:155px;max-height:52px}
+      .menu-toggle{display:block}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:22px 20px 26px;flex-direction:column;align-items:flex-start;gap:20px;background:white;border-bottom:1px solid var(--line)}
+      .nav-links.open{display:flex}.nav-links a{font-size:11px}
+      .hero{min-height:610px;background-position:58% center;background-image:linear-gradient(90deg,rgba(13,24,54,.96) 0%,rgba(13,24,54,.82) 64%,rgba(13,24,54,.46) 100%),url("img/pba-01.webp")}.hero-content{padding:82px 0 92px}.hero h1{font-size:clamp(56px,15vw,76px)}
+      .hero-copy{max-width:430px;font-size:13px}.hero-ornament{right:-155px;top:63%;transform:translateY(-50%) scale(.78);opacity:.25}
+      .hero-index{right:20px;bottom:22px}.strip-inner{min-height:100px;flex-direction:column;justify-content:center;align-items:flex-start;gap:8px}
+      .strip-phrase{font-size:21px}.strip-caption{text-align:left;font-size:8px}
+      section{padding:78px 0}.section-heading{margin-bottom:38px}.services-grid{grid-template-columns:1fr}
+      .service-card,.service-card+.service-card{min-height:auto;padding:27px 0 30px;border-left:0}
+      .service-card+.service-card{border-top:1px solid var(--line)}.service-card p{min-height:0;max-width:450px}.service-rule{margin:18px 0}
+      .why-layout,.contact-layout{grid-template-columns:1fr;gap:30px}.why-copy{min-height:390px;padding:30px}.why-quote{margin-top:25px}
+      .process-grid{grid-template-columns:1fr 1fr;gap:34px 22px}
+      .portal-inner{min-height:0;flex-direction:column;align-items:flex-start;padding-block:62px;gap:28px}
+      .contact-form{padding:25px 20px}.form-row{grid-template-columns:1fr;gap:0}
+      .footer-main{flex-direction:column;padding:38px 0}.footer-links{gap:17px 22px}
+      .footer-bottom{flex-direction:column;gap:8px}.whatsapp{right:16px;bottom:16px;width:52px;height:52px}
+    }
+    @media(max-width:390px){.hero-actions{flex-direction:column;align-items:stretch;max-width:280px}.process-grid{grid-template-columns:1fr}.strip-phrase{font-size:19px}}
+
+    .service-card { padding-top: 0; overflow: hidden; }
+    .service-card + .service-card { padding-top: 0; }
+.service-card .service-rule { margin-top: 18px; }
+@media (max-width:720px) {
+      .service-card, .service-card + .service-card { padding: 0 0 28px; }
+
+    }
+@media (max-width:720px) {
+}
+
+  
+    /* Corporate photography: real image layers, intentionally restrained */
+    .service-card { padding: 0 0 30px !important; overflow: hidden; }
+    .service-card + .service-card { padding-top: 0 !important; }
+    .service-photo { display: block; width: 100%; height: 178px; margin: 0 0 25px; object-fit: cover; object-position: center; filter: saturate(.72); }
+    .service-card .service-no, .service-card .service-rule, .service-card h3, .service-card p, .service-card .text-link { margin-left: 22px; margin-right: 22px; }
+    .service-card .service-no { display: block; }
+    .service-card .service-rule { margin-top: 18px; }
+    .why-copy { background-image: linear-gradient(90deg,rgba(13,24,54,.91),rgba(13,24,54,.69)),url("img/pba-03.webp") !important; background-size:cover; background-position:center; }
+    .method-image { height:230px; margin:-10px 0 38px; background:linear-gradient(90deg,rgba(13,24,54,.16),rgba(13,24,54,.03)),url("img/pba-04.webp") center 48%/cover; }
+    .portal { background-image:linear-gradient(90deg,rgba(247,246,243,.96) 0%,rgba(247,246,243,.83) 52%,rgba(247,246,243,.28) 100%),url("img/pba-03.webp"); background-size:cover; background-position:center; }
+    .contact-info { position:relative; isolation:isolate; padding:34px; color:white; background:linear-gradient(90deg,rgba(13,24,54,.91),rgba(13,24,54,.62)),url("img/pba-05.webp") center/cover; }
+    .contact-info h2, .contact-info > p, .contact-info .contact-detail strong, .contact-info .contact-detail p { color: white; }
+    .contact-info .contact-detail { border-color: rgba(255,255,255,.3); }
+    .contact-info .contact-detail small { color: #d8e0f2; }
+    @media (max-width:720px) {
+      .service-card, .service-card + .service-card { padding: 0 0 28px !important; }
+      .service-photo { height: 185px; margin-bottom: 20px; }
+      .method-image { height: 170px; margin: 0 0 30px; }
+      .contact-info { padding: 28px 22px; }
+    }
+
+  
+    /* Ajustes editoriales PBA: fotografías integradas, jerarquía y responsive */
+    :root { --paper:#FAFAF8; --mist:#F0F2F6; --navy-deep:#101A3A; }
+    body { background:var(--paper); }
+    .site-header { box-shadow:0 1px 0 rgba(16,26,58,.06); }
+    .services-grid { align-items:stretch; border-top:1px solid rgba(16,26,58,.16); border-bottom:1px solid rgba(16,26,58,.16); }
+    .service-card { min-width:0; padding:0 24px 34px !important; }
+    .service-card:first-child { padding-left:0 !important; }
+    .service-card:last-child { padding-right:0 !important; }
+    .service-card + .service-card { border-left:1px solid rgba(16,26,58,.13); }
+    .service-photo { display:block; width:calc(100% + 48px); max-width:none; height:205px; margin:0 -24px 27px; object-fit:cover; object-position:center; filter:saturate(.72) contrast(1.02); }
+    .service-card:first-child .service-photo { width:calc(100% + 24px); margin-left:0; }
+    .service-card:last-child .service-photo { width:calc(100% + 24px); margin-right:0; }
+    .service-card h3 { letter-spacing:-.015em; }
+    .service-card p { min-height:90px; }
+    .why { background:#F0F2F6; }
+    .why-layout { gap:58px; }
+    .why-copy { min-height:520px; padding:clamp(30px,4vw,52px); background-size:cover; background-position:center; }
+    .why-list { align-self:center; }
+    .why-item { padding:29px 0; }
+    .method-image { position:relative; height:290px; overflow:hidden; background-size:cover !important; background-position:center 47% !important; }
+    .method-image::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(16,26,58,.20),transparent 65%); }
+    .portal { background-position:center 52% !important; }
+    .portal-inner { min-height:340px; }
+    .contact-info { min-height:100%; }
+    .contact-form { border:1px solid rgba(16,26,58,.06); }
+    .field input,.field textarea,.field select { background:rgba(255,255,255,.38); padding-left:10px; padding-right:10px; }
+    .form-note { max-width:520px; }
+    .whatsapp { display:none; }
+    .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible { outline:2px solid #52679D; outline-offset:3px; }
+    @media(max-width:720px) {
+      .services-grid { display:block; }
+      .service-card,.service-card:first-child,.service-card:last-child { padding:0 0 30px !important; border-left:0; }
+      .service-card + .service-card { padding-top:26px !important; border-top:1px solid rgba(16,26,58,.13); }
+      .service-photo,.service-card:first-child .service-photo,.service-card:last-child .service-photo { width:100%; height:210px; margin:0 0 22px; }
+      .service-card p { min-height:0; }
+      .why-copy { min-height:440px; }
+      .method-image { height:205px; }
+      .portal { background-position:60% center !important; }
+    }
+    @media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto} *,*::before,*::after{transition:none !important;animation:none !important} }
+
+  
+    /* PBA refinement — editorial hierarchy, embedded photography and cleaner rhythm */
+    .positioning { background:#fff; border-bottom:1px solid rgba(16,26,58,.10); }
+    .positioning-inner { min-height:112px; display:flex; align-items:center; justify-content:space-between; gap:32px; }
+    .positioning-inner p { margin:0; max-width:650px; color:var(--navy-deep); font:500 clamp(20px,2.4vw,28px) var(--serif); }
+    .positioning-inner span { color:#66718a; font-size:9px; font-weight:700; letter-spacing:.17em; white-space:nowrap; }
+    .positioning-inner i { color:#52679D; font-style:normal; padding:0 7px; }
+    .service-photo { height:215px !important; filter:none !important; }
+    .service-scope { list-style:none; margin:0 22px 25px; padding:13px 0 0; border-top:1px solid rgba(16,26,58,.12); }
+    .service-scope li { position:relative; margin:7px 0; padding-left:13px; color:#5d6678; font-size:10px; line-height:1.55; }
+    .service-scope li::before { content:""; position:absolute; left:0; top:.65em; width:4px; height:4px; background:#52679D; border-radius:50%; }
+    .service-card p { min-height:0 !important; }
+    .why-copy { background-image:linear-gradient(90deg,rgba(12,23,53,.91),rgba(12,23,53,.68)),url("img/pba-06.webp") !important; }
+    .method-image { background-image:linear-gradient(90deg,rgba(12,23,53,.12),rgba(12,23,53,.02)),url("img/pba-07.webp") !important; }
+    .portal { background-image:linear-gradient(90deg,rgba(247,248,250,.97) 0%,rgba(247,248,250,.91) 58%,rgba(247,248,250,.55) 100%),url("img/pba-08.webp") !important; background-size:cover !important; background-position:center 53% !important; }
+    .contact-info { background-image:linear-gradient(90deg,rgba(12,23,53,.92),rgba(12,23,53,.72)),url("img/pba-09.webp") !important; background-size:cover !important; background-position:center !important; }
+    .why-copy h2 { max-width:470px; }
+    .why-copy p { max-width:440px; }
+    .process-card { padding-top:20px; }
+    .process-card h3 { font-size:28px; }
+    .portal .btn { min-width:220px; }
+    .contact-form { background:#F2F4F8; }
+    .contact-info { padding:clamp(28px,4vw,48px); }
+    .footer-main { align-items:flex-start; }
+    @media(max-width:720px) {
+      .positioning-inner { min-height:0; padding-top:25px; padding-bottom:25px; display:block; }
+      .positioning-inner span { display:block; margin-top:13px; white-space:normal; }
+      .service-photo { height:190px !important; }
+      .service-scope { margin-bottom:22px; }
+      .portal { background-image:linear-gradient(90deg,rgba(247,248,250,.96),rgba(247,248,250,.82)),url("img/pba-08.webp") !important; }
+    }
+
+  </style>
+<style id="pba-redesign">
+  :root { --pba-ink:#18213a; --pba-navy:#1b2d6b; --pba-paper:#fafaf8; --pba-muted:#687184; --pba-bluegray:#e9edf4; }
+  body { background:var(--pba-paper); color:var(--pba-ink); }
+  .services-editorial { padding:120px 0 112px; background:#fff; }
+  .services-intro { display:grid; grid-template-columns:1.15fr .85fr; gap:90px; align-items:end; margin-bottom:70px; }
+  .services-intro h2,.method-heading h2 { margin:20px 0 0; color:var(--pba-navy); font:500 clamp(48px,5.6vw,72px)/.94 var(--serif); letter-spacing:-.035em; }
+  .services-intro h2 em,.method-heading h2 em { color:#60749d; font-style:normal; }
+  .services-intro>p { max-width:420px; margin:0 0 6px; color:var(--pba-muted); font-size:14px; line-height:1.9; }
+  .practice-row { display:grid; grid-template-columns:1.05fr .95fr; min-height:390px; border-top:1px solid #dce1e9; }
+  .practice-row:last-child { border-bottom:1px solid #dce1e9; }
+  .practice-row.reverse { grid-template-columns:.95fr 1.05fr; }
+  .practice-row.reverse .practice-photo { order:2; }
+  .practice-row.reverse .practice-copy { order:1; padding-left:0; padding-right:70px; }
+  .practice-photo { position:relative; min-height:350px; overflow:hidden; background:#e7ebf2; }
+  .practice-photo img { display:block; width:100%; height:100%; min-height:350px; object-fit:cover; filter:saturate(.78); }
+  .practice-photo span { position:absolute; left:22px; bottom:17px; color:white; font:500 34px var(--serif); text-shadow:0 1px 8px #17213b; }
+  .practice-copy { align-self:center; padding:55px 0 55px 70px; }
+  .practice-kicker { color:#60749d; font-size:9px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; }
+  .practice-copy h3 { margin:18px 0; color:var(--pba-navy); font:500 clamp(38px,4vw,53px)/.95 var(--serif); }
+  .practice-copy p { max-width:440px; color:var(--pba-muted); font-size:13px; line-height:1.9; }
+  .practice-link { display:inline-flex; gap:15px; align-items:center; margin-top:14px; color:var(--pba-navy); font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+  .practice-link b { color:#60749d; font-size:18px; font-weight:400; }
+  .pba-manifesto { padding:0 0 110px; background:#eef1f6; }
+  .manifesto-image { height:510px; background-image:linear-gradient(90deg,rgba(12,23,53,.08),rgba(12,23,53,.02)),url(img/pba-01.webp); background-size:cover; background-position:center 48%; }
+  .manifesto-panel { width:min(620px,calc(100% - 48px)); margin:-170px max(24px,calc((100% - 1160px)/2)) 0 auto; position:relative; padding:58px 62px 48px; background:#fff; box-shadow:0 20px 60px rgba(17,30,65,.08); }
+  .manifesto-panel h2 { margin:20px 0; color:var(--pba-navy); font:500 clamp(42px,4.5vw,59px)/.96 var(--serif); letter-spacing:-.025em; }
+  .manifesto-panel p { max-width:440px; color:var(--pba-muted); font-size:13px; line-height:1.9; }
+  .manifesto-signature { margin-top:34px; padding-top:19px; border-top:1px solid #dce1e9; color:var(--pba-navy); font:600 14px var(--serif); letter-spacing:.17em; }
+  .manifesto-signature span { display:block; margin-top:4px; color:#78839a; font:600 8px var(--sans); letter-spacing:.19em; }
+  .value-band { display:grid; grid-template-columns:repeat(3,1fr); gap:42px; padding-top:90px; }
+  .value-band>div { border-top:1px solid #aab5c9; padding-top:20px; }
+  .value-band strong { color:#60749d; font:500 16px var(--serif); }
+  .value-band h3 { margin:15px 0 8px; color:var(--pba-navy); font:500 27px var(--serif); }
+  .value-band p { max-width:280px; margin:0; color:var(--pba-muted); font-size:12px; line-height:1.8; }
+  .method-editorial { padding:115px 0 125px; background:#fff; }
+  .method-heading { display:grid; grid-template-columns:1fr .8fr; gap:65px; align-items:end; margin-bottom:72px; }
+  .method-heading .eyebrow { grid-column:1/-1; margin-bottom:-45px; }
+  .method-heading h2 { margin:0; }
+  .method-heading>p { max-width:390px; margin:0 0 5px; color:var(--pba-muted); font-size:13px; line-height:1.9; }
+  .method-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:30px; }
+  .method-step { padding-top:22px; border-top:1px solid #8090ae; }
+  .method-step>span { color:#60749d; font-size:9px; font-weight:700; letter-spacing:.16em; }
+  .method-step h3 { margin:24px 0 10px; color:var(--pba-navy); font:500 28px var(--serif); }
+  .method-step p { margin:0; color:var(--pba-muted); font-size:12px; line-height:1.85; }
+  .portal { background-color:#e9edf4 !important; }
+  .portal-inner { min-height:350px; }
+  .portal h2 { max-width:570px; color:var(--pba-navy); }
+  .portal p { color:#56627a; }
+  .contact-layout { align-items:stretch; gap:70px; }
+  .contact-info { display:flex; flex-direction:column; justify-content:center; }
+  .contact-form { padding:42px; background:#f0f2f6; border:0; }
+  .contact-form .btn { margin-top:10px; }
+  .footer-main { border-bottom:1px solid rgba(255,255,255,.08); }
+  @media(max-width:760px) {
+    .services-editorial { padding:78px 0; }
+    .services-intro { display:block; margin-bottom:40px; }
+    .services-intro>p { margin-top:24px; }
+    .practice-row,.practice-row.reverse { display:flex; flex-direction:column; min-height:0; padding:24px 0; }
+    .practice-row.reverse .practice-photo,.practice-row.reverse .practice-copy { order:initial; }
+    .practice-photo,.practice-photo img { min-height:220px; height:220px; }
+    .practice-copy,.practice-row.reverse .practice-copy { padding:25px 0 10px; }
+    .practice-copy h3 { font-size:42px; }
+    .manifesto-image { height:300px; }
+    .manifesto-panel { margin:-50px auto 0; padding:35px 26px; }
+    .value-band { grid-template-columns:1fr; gap:25px; padding-top:55px; }
+    .method-editorial { padding:78px 0; }
+    .method-heading { display:block; margin-bottom:45px; }
+    .method-heading>p { margin-top:24px; }
+    .method-steps { grid-template-columns:1fr 1fr; gap:30px 20px; }
+    .contact-layout { gap:30px; }
+    .contact-form { padding:25px 20px; }
+  }
+  @media(max-width:420px) { .method-steps { grid-template-columns:1fr; } }
+</style>
+<style id="pba-brand-presence">
+  /* Identidad PBA: mayor presencia sin alterar el arte original del logo */
+  .brand{min-width:250px;flex:0 0 auto}
+  .brand-logo{width:250px;max-height:82px}
+  .nav{min-height:104px;gap:30px}
+  .hero-brand{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;margin:0 0 34px;background:rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.72);box-shadow:0 14px 42px rgba(0,0,0,.16)}
+  .hero-brand img{display:block;width:226px;height:auto;max-height:88px;object-fit:contain}
+  .hero-content{max-width:760px}
+  .hero h1{max-width:760px}
+  .footer-logo{width:250px;max-width:100%}
+  @media(max-width:1050px){.brand{min-width:215px}.brand-logo{width:215px;max-height:72px}.nav{min-height:92px;gap:18px}}
+  @media(max-width:760px){.brand{min-width:0}.brand-logo{width:190px;max-height:62px}.nav{min-height:78px}.hero-brand{padding:10px 14px;margin-bottom:27px}.hero-brand img{width:190px;max-height:72px}}
+  @media(max-width:420px){.brand-logo{width:166px;max-height:55px}.hero-brand img{width:170px}}
+</style>
+<style id="pba-final-adjustments">
+:root{--pba-navy:#1B2D6B !important;}
+/* Marca monocromática: los acentos usan exclusivamente tonos del azul institucional. */
+.services-intro h2 em,.practice-kicker,.practice-link b,.value-band strong,.method-step>span{color:#1B2D6B !important}
+.practice-row,.method-step,.value-band>div{border-color:rgba(27,45,107,.42) !important}
+.positioning-inner i{color:#1B2D6B !important}
+/* El logo ya está en la navegación; no duplicarlo sobre la fotografía de portada. */
+.hero-brand{display:none !important}
+/* Legibilidad mínima solicitada. */
+body p,.hero p,.positioning p,.services-intro>p,.practice-copy p,.manifesto-panel p,.value-band p,.method-heading>p,.method-step p,.portal p,.contact-info p{font-size:16px !important;line-height:1.7}
+nav a,.nav a,.btn,button,.practice-link,.eyebrow,.practice-kicker,label,.field label,.method-step>span{font-size:13px !important}
+/* Reducir el aire alrededor del bloque de posicionamiento. */
+.positioning{padding-top:30px !important;padding-bottom:30px !important}
+.positioning-inner{padding-top:0 !important;padding-bottom:0 !important;gap:12px !important}
+.positioning-inner p{margin:0 !important;max-width:850px}
+.positioning-inner span{margin-top:0 !important}
+@media(max-width:760px){.positioning{padding-top:24px !important;padding-bottom:24px !important}}
+</style><style id="pba-conexion">
+.nav-links a,.nav-cta{white-space:nowrap}
+@media(min-width:981px){.nav-links .solo-movil{display:none}}
+.whatsapp{display:grid}
+.menu-toggle{font-size:28px !important;line-height:1;min-width:44px;min-height:44px}
+.wa-lista a{display:block;width:fit-content;margin-top:8px;font-size:18px;color:#fff;text-decoration:underline;text-underline-offset:4px}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-note{font-size:15px !important}
+.form-note.error{color:#A32020}.form-note.ok{color:#1B2D6B;font-weight:600}
+.contact-form .btn[disabled]{opacity:.6;cursor:wait}
+.strip-caption,.positioning-inner span,.contact-detail small,.footer-bottom,.manifesto-signature span{font-size:12px !important;letter-spacing:.08em !important}
+.footer-bottom{color:rgba(255,255,255,.75) !important}
+.contact-info .eyebrow{color:#d8e0f2 !important}
+.field input,.field textarea,.field select{font-size:16px !important}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container nav">
+<a aria-label="Pernet Business Advisors, inicio" class="brand" href="#inicio">
+<img alt="PBA — Pernet Business Advisors, Estrategia, Finanzas y Crecimiento" class="brand-logo" src="img/pba-10.png"/>
+</a>
+<button aria-expanded="false" aria-label="Abrir menú" class="menu-toggle" id="menuToggle">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#nosotros">Por qué PBA</a>
+<a href="#metodo">Metodología</a>
+<a class="solo-movil" href="https://portal.pbacol.com">Portal de clientes</a>
+<a href="#contacto">Contacto</a>
+</nav>
+<a class="btn nav-cta" href="https://portal.pbacol.com">Portal de clientes <span class="arrow">↗</span></a>
+</div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="container">
+<div class="hero-content">
+
+<span class="eyebrow">Firma de asesoría empresarial · Barranquilla</span>
+<h1>Claridad para decidir.<br/><em>Confianza para crecer.</em></h1>
+<p class="hero-copy">Acompañamos a las empresas a tomar mejores decisiones a través de una gestión empresarial, financiera y tributaria rigurosa, cercana y orientada a resultados.</p>
+<div class="hero-actions">
+<a class="btn" href="#servicios">Conozca nuestros servicios <span class="arrow">↗</span></a>
+<a class="btn btn-outline" href="#contacto">Hablemos de su empresa</a>
+</div>
+<p class="hero-note">Estrategia <span>✦</span> Finanzas <span>✦</span> Crecimiento</p>
+</div>
+</div>
+<div class="hero-index">PBA / 01</div>
+</section>
+<div class="intro-strip">
+<div class="container strip-inner">
+<div class="strip-phrase">Más que asesores, soluciones<span>✦</span></div>
+<div class="strip-caption">Criterio profesional. Visión de negocio. Acompañamiento continuo.</div>
+</div>
+</div>
+<section aria-label="Enfoque PBA" class="positioning">
+<div class="container positioning-inner">
+<p>Una firma para acompañar la gestión, fortalecer el control y anticipar decisiones.</p>
+<span>EMPRESA <i>✦</i> FINANZAS <i>✦</i> TRIBUTOS</span>
+</div>
+</section>
+<section class="services-editorial" id="servicios">
+<div class="container">
+<div class="services-intro">
+<div>
+<span class="eyebrow">Áreas de práctica</span>
+<h2>Una visión más clara.<br/><em>Una empresa mejor dirigida.</em></h2>
+</div>
+<p>Integramos conocimiento contable, financiero y tributario para que la información de su empresa se convierta en una herramienta de gestión.</p>
+</div>
+<article class="practice-row">
+<div class="practice-photo"><img alt="Asesoría empresarial y gestión estratégica" loading="lazy" src="img/pba-11.webp"/><span>01</span></div>
+<div class="practice-copy"><span class="practice-kicker">Gestión y control</span><h3>Asesoría<br/>empresarial</h3><p>Ordenamos los procesos y fortalecemos los controles que respaldan la operación. Acompañamos la gestión contable, auditoría, control interno y revisión de información financiera.</p><a class="practice-link" href="#contacto">Conversemos sobre su empresa <b>↗</b></a></div>
+</article>
+<article class="practice-row reverse">
+<div class="practice-photo"><img alt="Análisis financiero y planeación" loading="lazy" src="img/pba-12.webp"/><span>02</span></div>
+<div class="practice-copy"><span class="practice-kicker">Análisis y planeación</span><h3>Asesoría<br/>financiera</h3><p>Leemos los resultados del negocio y los traducimos en información para la gerencia: indicadores, presupuestos, análisis de estados financieros y seguimiento de desempeño.</p><a class="practice-link" href="#contacto">Analicemos sus cifras <b>↗</b></a></div>
+</article>
+<article class="practice-row">
+<div class="practice-photo"><img alt="Gestión documental y cumplimiento tributario" loading="lazy" src="img/pba-13.webp"/><span>03</span></div>
+<div class="practice-copy"><span class="practice-kicker">Cumplimiento y prevención</span><h3>Asesoría<br/>tributaria</h3><p>Gestionamos las obligaciones tributarias nacionales y territoriales con criterio técnico, planeación y atención a los cambios normativos que pueden impactar su negocio.</p><a class="practice-link" href="#contacto">Revisemos sus obligaciones <b>↗</b></a></div>
+</article>
+</div>
+</section>
+<section class="pba-manifesto" id="nosotros">
+<div aria-label="Arquitectura corporativa y espacio ejecutivo" class="manifesto-image" role="img" style="background-image:url('img/pba-14.webp')"></div>
+<div class="manifesto-panel">
+<span class="eyebrow">La forma PBA</span>
+<h2>El criterio está en<br/>ver lo que otros<br/>miran por separado.</h2>
+<p>Una decisión financiera tiene implicaciones operativas. Una decisión tributaria afecta el flujo de caja. Por eso trabajamos conectando las áreas que explican la realidad de su empresa.</p>
+<div class="manifesto-signature">PERNET <span>BUSINESS ADVISORS</span></div>
+</div>
+<div class="container value-band">
+<div><strong>01</strong><h3>Rigor profesional</h3><p>Información revisada, procesos definidos y criterio técnico.</p></div>
+<div><strong>02</strong><h3>Visión integral</h3><p>Conectamos contabilidad, finanzas, control y tributos.</p></div>
+<div><strong>03</strong><h3>Acompañamiento</h3><p>Seguimiento cercano y comunicación directa con el cliente.</p></div>
+</div>
+</section>
+<section class="method-editorial" id="metodo">
+<div class="container">
+<div class="method-heading">
+<span class="eyebrow">Cómo trabajamos</span>
+<h2>Entender primero.<br/><em>Actuar con fundamento.</em></h2>
+<p>No aplicamos una receta estándar. El alcance y el ritmo del trabajo responden a la realidad de cada empresa.</p>
+</div>
+<div class="method-steps">
+<div class="method-step"><span>01 / CONOCER</span><h3>Escuchamos</h3><p>Entendemos la operación, los retos y las prioridades de la gerencia.</p></div>
+<div class="method-step"><span>02 / EVALUAR</span><h3>Diagnosticamos</h3><p>Revisamos la información y establecemos los asuntos que requieren atención.</p></div>
+<div class="method-step"><span>03 / DEFINIR</span><h3>Proponemos</h3><p>Planteamos acciones concretas, responsables y entregables claros.</p></div>
+<div class="method-step"><span>04 / ACOMPAÑAR</span><h3>Hacemos seguimiento</h3><p>Medimos avances y mantenemos la comunicación durante el proceso.</p></div>
+</div>
+</div>
+</section>
+<section class="portal" id="portal">
+<div class="container portal-inner">
+<div class="portal-copy">
+<span class="eyebrow">Un espacio para nuestros clientes</span>
+<h2>La gestión de su empresa, con seguimiento y orden.</h2>
+<p>PBA Manager es el entorno de trabajo para nuestros clientes. Desde allí podrán consultar la información y el avance de los procesos que acompañamos. El acceso se habilita directamente con nuestro equipo.</p>
+</div>
+<a class="btn" href="https://portal.pbacol.com" id="managerLink">Acceso de clientes <span class="arrow">↗</span></a>
+</div>
+</section>
+<section id="contacto">
+<div class="container contact-layout">
+<div class="contact-info">
+<span class="eyebrow">Hablemos</span>
+<h2>Hablemos de lo que su empresa necesita.</h2>
+<p>Compártanos su necesidad y el contexto de su empresa. Le responderemos para definir si podemos ayudarle y cuál sería el siguiente paso.</p>
+<div class="contact-detail"><small>Ubicación</small><strong>Barranquilla, Colombia</strong><p>Atención a empresas en Colombia.</p></div>
+<div class="contact-detail"><small>Contacto directo</small><strong>Conversemos por WhatsApp</strong><p class="wa-lista"><a href="https://wa.me/573169808885?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20PBA." target="_blank" rel="noopener">316 980 8885</a><a href="https://wa.me/573116719334?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20PBA." target="_blank" rel="noopener">311 671 9334</a></p></div>
+</div>
+<form class="contact-form" id="contactForm">
+<div class="form-row">
+<div class="field"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" placeholder="Su nombre" required="" type="text"/></div>
+<div class="field"><label for="empresa">Empresa</label><input id="empresa" name="empresa" placeholder="Nombre de su empresa" type="text"/></div>
+</div>
+<div class="form-row">
+<div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="correo" placeholder="nombre@empresa.com" required="" type="email"/></div>
+<div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" placeholder="+57" type="tel"/></div>
+</div>
+<div class="field"><label for="area">Área de interés</label><select id="area" name="area"><option value="">Seleccione un servicio</option><option>Asesoría empresarial</option><option>Asesoría financiera</option><option>Asesoría tributaria</option><option>Otro asunto</option></select></div>
+<div class="field"><label for="mensaje">¿En qué podemos ayudarle?</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntenos brevemente sobre su necesidad..."></textarea></div>
+<div class="trampa" aria-hidden="true"><label for="hp">No llenar</label><input id="hp" name="_hp" tabindex="-1" autocomplete="off" type="text"/></div>
+<button class="btn" type="submit">Enviar consulta</button>
+<p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+
+</form>
+</div>
+</section>
+</main>
+<footer>
+<div class="container footer-main">
+<div class="footer-brand">
+<a class="brand" href="#inicio">
+<img alt="PBA — Pernet Business Advisors" class="brand-logo footer-logo" src="img/pba-10.png"/>
+</a>
+<p>Estrategia, finanzas y crecimiento para empresas que buscan avanzar con claridad y confianza.</p>
+</div>
+<nav aria-label="Enlaces del pie de página" class="footer-links">
+<a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Por qué PBA</a><a href="#metodo">Cómo trabajamos</a><a href="https://portal.pbacol.com">Portal de clientes</a><a href="#contacto">Contacto</a>
+</nav>
+</div>
+<div class="container footer-bottom">
+<span>© <span id="year"></span> Pernet Business Advisors. Todos los derechos reservados.</span>
+<span>Barranquilla · Colombia</span>
+</div>
+</footer>
+<a aria-label="Escribir a PBA por WhatsApp" class="whatsapp" href="https://wa.me/573169808885?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20PBA." rel="noopener" target="_blank" title="WhatsApp">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.6 5.96L.05 24l6.26-1.64a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.88 9.88 0 0 1-1.52-5.26c0-5.47 4.45-9.92 9.93-9.92a9.85 9.85 0 0 1 7.02 2.91 9.85 9.85 0 0 1 2.9 7.02c0 5.48-4.45 9.93-9.93 9.93Zm5.45-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35Z"></path></svg>
+</a>
+<script>
+    const LEAD_URL = 'https://portal.pbacol.com/api/lead';
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open'); menuToggle.setAttribute('aria-expanded','false'); menuToggle.textContent='☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', async event => {
+      event.preventDefault();
+      const form = event.currentTarget, note = document.getElementById('formNote'), btn = form.querySelector('button');
+      const v = n => (form.elements[n].value || '').trim();
+      btn.disabled = true; note.className = 'form-note'; note.textContent = 'Enviando su consulta…';
+      try {
+        const res = await fetch(LEAD_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nombre: v('nombre'), empresa: v('empresa'), email: v('correo'), telefono: v('telefono'), servicio_interes: v('area'), mensaje: v('mensaje'), _hp: v('_hp') }) });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok) throw new Error('lead');
+        form.reset(); note.classList.add('ok'); note.textContent = 'Recibimos su consulta. Le responderemos pronto.';
+      } catch (e) {
+        note.classList.add('error'); note.textContent = 'No pudimos enviar su consulta. Inténtelo de nuevo o escríbanos por WhatsApp al 316 980 8885.';
+      } finally { btn.disabled = false; }
+    });
+  </script>
+</body>
+</html>
