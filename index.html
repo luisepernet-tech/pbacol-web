@@ -374,6 +374,13 @@ nav a,.nav a,.btn,button,.practice-link,.eyebrow,.practice-kicker,label,.field l
 .contact-info .eyebrow{color:#d8e0f2 !important}
 .field input,.field textarea,.field select{font-size:16px !important}
 </style>
+<style id="pba-video">
+.portal-inner{flex-wrap:wrap}
+.portal-video{flex:0 0 100%;margin:14px 0 0}
+.portal-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#eef1f6;border:1px solid rgba(27,45,107,.16);box-shadow:0 20px 60px rgba(17,30,65,.12)}
+.portal-video figcaption{margin-top:14px;color:#56627a;font-size:15px;line-height:1.6}
+@media(max-width:760px){.portal-inner{flex-wrap:nowrap}.portal-video{flex:none;width:100%;margin:0}}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -482,6 +489,12 @@ nav a,.nav a,.btn,button,.practice-link,.eyebrow,.practice-kicker,label,.field l
 <p>PBA Manager es el entorno de trabajo para nuestros clientes. Desde allí podrán consultar la información y el avance de los procesos que acompañamos. El acceso se habilita directamente con nuestro equipo.</p>
 </div>
 <a class="btn" href="https://portal.pbacol.com" id="managerLink">Acceso de clientes <span class="arrow">↗</span></a>
+<figure class="portal-video">
+<video controls preload="none" playsinline poster="video/portada.jpg" width="1280" height="720" aria-label="Video: así es la plataforma y el informe que reciben los clientes de PBA">
+<source src="video/plataforma-pba.mp4" type="video/mp4"/>
+</video>
+<figcaption>Conozca la plataforma y el informe en poco más de un minuto. Empresa y cifras de ejemplo.</figcaption>
+</figure>
 </div>
 </section>
 <section id="contacto">
