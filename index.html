@@ -516,6 +516,13 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 .founder-list b{display:block;color:var(--navy);font-weight:600}
 .founder-list li>span{color:var(--navy)}
 @media(max-width:760px){.founder-section{padding:78px 0}.founder-grid{grid-template-columns:1fr;gap:34px}.founder-list li{grid-template-columns:1fr;gap:2px}}
+.plataformas{scroll-margin-top:110px;flex:0 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:10px}
+.plataforma{display:flex;flex-direction:column;background:white;border:1px solid rgba(27,45,107,.16);box-shadow:0 20px 60px rgba(17,30,65,.08)}
+.plataforma-img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;background:#eef1f6;border-bottom:1px solid rgba(27,45,107,.12)}
+.plataforma-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:28px;flex-grow:1}
+.plataforma h3{margin:0;color:var(--navy);font-size:32px;line-height:1}
+.plataforma p{margin:0;color:#59647D;font-size:15px;line-height:1.7;flex-grow:1}
+@media(max-width:760px){.plataformas{grid-template-columns:1fr;width:100%}}
 </style>
 </head>
 <body>
@@ -530,6 +537,7 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <a href="#servicios">Servicios</a>
 <a href="#nosotros">Por qué PBA</a>
 <a href="#metodo">Metodología</a>
+<a href="#plataformas">Plataformas</a>
 <a class="solo-movil" href="https://portal.pbacol.com">Portal de clientes</a>
 <a href="#contacto">Contacto</a>
 </nav>
@@ -579,6 +587,26 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 </video>
 <figcaption>Conozca la plataforma y el informe en poco más de un minuto. Empresa y cifras de ejemplo.</figcaption>
 </figure>
+<div class="plataformas" id="plataformas" aria-label="Plataformas PBA">
+<article class="plataforma">
+<img class="plataforma-img" src="img/plataforma-manager.webp" width="868" height="489" loading="lazy" alt="Pantalla de inicio de PBA Manager con el estado de la contabilidad del mes">
+<div class="plataforma-body">
+<span class="eyebrow">Para clientes</span>
+<h3>PBA Manager</h3>
+<p>Consulte el estado de su contabilidad, sus documentos, sus solicitudes y los próximos vencimientos de su empresa.</p>
+<a class="btn" href="https://portal.pbacol.com">Ingresar <span class="arrow">↗</span></a>
+</div>
+</article>
+<article class="plataforma">
+<img class="plataforma-img" src="img/plataforma-calendar.webp" width="800" height="500" loading="lazy" alt="Pantalla de acceso de PBA Calendar">
+<div class="plataforma-body">
+<span class="eyebrow">Para contadores</span>
+<h3>PBA Calendar</h3>
+<p>Control de vencimientos tributarios de todos sus clientes, con avisos automáticos 7 días y 1 día antes.</p>
+<a class="btn btn-outline" href="https://calendar.pbacol.com">Ingresar <span class="arrow">↗</span></a>
+</div>
+</article>
+</div>
 </div>
 </section>
 <section class="services-editorial" id="servicios">
@@ -687,7 +715,7 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <p>Estrategia, finanzas y crecimiento para empresas que buscan avanzar con claridad y confianza.</p>
 </div>
 <nav aria-label="Enlaces del pie de página" class="footer-links">
-<a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Por qué PBA</a><a href="#metodo">Cómo trabajamos</a><a href="contadores-en-colombia.html">Atención en todo el país</a><a href="https://portal.pbacol.com">Portal de clientes</a><a href="#contacto">Contacto</a>
+<a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Por qué PBA</a><a href="#metodo">Cómo trabajamos</a><a href="#plataformas">Plataformas</a><a href="contadores-en-colombia.html">Atención en todo el país</a><a href="https://portal.pbacol.com">Portal de clientes</a><a href="#contacto">Contacto</a>
 </nav>
 </div>
 <div class="container footer-bottom">
