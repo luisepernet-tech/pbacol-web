@@ -522,6 +522,8 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 .plataforma-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:28px;flex-grow:1}
 .plataforma h3{margin:0;color:var(--navy);font-size:32px;line-height:1}
 .plataforma p{margin:0;color:#59647D;font-size:15px;line-height:1.7;flex-grow:1}
+.plataforma-usos{display:grid;gap:14px;flex-grow:1}
+.plataforma-usos h4{margin:0 0 4px;color:var(--navy);font-size:16px;font-weight:700}
 @media(max-width:760px){.plataformas{grid-template-columns:1fr;width:100%}}
 </style>
 </head>
@@ -591,9 +593,12 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <article class="plataforma">
 <img class="plataforma-img" src="img/plataforma-manager.webp" width="868" height="489" loading="lazy" alt="Pantalla de inicio de PBA Manager con el estado de la contabilidad del mes">
 <div class="plataforma-body">
-<span class="eyebrow">Para clientes</span>
+<span class="eyebrow">Clientes y equipo PBA</span>
 <h3>PBA Manager</h3>
-<p>Consulte el estado de su contabilidad, sus documentos, sus solicitudes y los próximos vencimientos de su empresa.</p>
+<div class="plataforma-usos">
+<div><h4>Para el cliente</h4><p>Acceso privado para consultar el estado de la contabilidad, los documentos y los próximos vencimientos de su empresa. Permite, además, presentar solicitudes a nuestro equipo.</p></div>
+<div><h4>Para el equipo PBA</h4><p>Centro de operaciones de la firma. Reúne la gestión de tareas, el seguimiento mensual, los documentos, las obligaciones tributarias y los informes de cada empresa.</p></div>
+</div>
 <a class="btn" href="https://portal.pbacol.com">Ingresar <span class="arrow">↗</span></a>
 </div>
 </article>
