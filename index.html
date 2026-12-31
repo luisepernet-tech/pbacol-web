@@ -5,8 +5,104 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#1B2D6B" name="theme-color"/>
-<meta content="Pernet Business Advisors: asesoría empresarial, financiera y tributaria en Barranquilla, Colombia. Estrategia, finanzas y crecimiento." name="description"/>
-<title>Pernet Business Advisors | Estrategia, Finanzas y Crecimiento</title>
+<meta content="Pernet Business Advisors (PBA): contabilidad, impuestos, auditoría y asesoría financiera para empresas en Barranquilla y la costa Caribe colombiana." name="description"/>
+<title>Asesoría contable, tributaria y financiera en Barranquilla | PBA</title>
+<link href="https://pbacol.com/" rel="canonical"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://pbacol.com/#website",
+   "url": "https://pbacol.com/",
+   "name": "Pernet Business Advisors",
+   "alternateName": "PBA",
+   "inLanguage": "es-CO",
+   "publisher": {
+    "@id": "https://pbacol.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://pbacol.com/#organization",
+   "name": "Pernet Business Advisors",
+   "alternateName": "PBA",
+   "url": "https://pbacol.com/",
+   "description": "Pernet Business Advisors (PBA): contabilidad, impuestos, auditoría y asesoría financiera para empresas en Barranquilla y la costa Caribe colombiana.",
+   "telephone": "+573169808885",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Barranquilla",
+    "addressRegion": "Atlántico",
+    "addressCountry": "CO"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Luis Eduardo Pernet Castro",
+    "jobTitle": "Contador público"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Barranquilla"
+    },
+    {
+     "@type": "City",
+     "name": "Cartagena"
+    },
+    {
+     "@type": "City",
+     "name": "Santa Marta"
+    },
+    {
+     "@type": "City",
+     "name": "Montería"
+    },
+    {
+     "@type": "City",
+     "name": "Sincelejo"
+    },
+    {
+     "@type": "City",
+     "name": "Valledupar"
+    },
+    {
+     "@type": "City",
+     "name": "Riohacha"
+    },
+    {
+     "@type": "Country",
+     "name": "Colombia"
+    }
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Asesoría empresarial, contabilidad y auditoría"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Asesoría financiera"
+     }
+    },
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Asesoría tributaria"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
@@ -420,6 +516,15 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 .founder-list b{display:block;color:var(--navy);font-weight:600}
 .founder-list li>span{color:var(--navy)}
 @media(max-width:760px){.founder-section{padding:78px 0}.founder-grid{grid-template-columns:1fr;gap:34px}.founder-list li{grid-template-columns:1fr;gap:2px}}
+.plataformas{scroll-margin-top:110px;flex:0 0 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:10px}
+.plataforma{display:flex;flex-direction:column;background:white;border:1px solid rgba(27,45,107,.16);box-shadow:0 20px 60px rgba(17,30,65,.08)}
+.plataforma-img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;background:#eef1f6;border-bottom:1px solid rgba(27,45,107,.12)}
+.plataforma-body{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:28px;flex-grow:1}
+.plataforma h3{margin:0;color:var(--navy);font-size:32px;line-height:1}
+.plataforma p{margin:0;color:#59647D;font-size:15px;line-height:1.7;flex-grow:1}
+.plataforma-usos{display:grid;gap:14px;flex-grow:1}
+.plataforma-usos h4{margin:0 0 4px;color:var(--navy);font-size:16px;font-weight:700}
+@media(max-width:760px){.plataformas{grid-template-columns:1fr;width:100%}}
 </style>
 </head>
 <body>
@@ -434,6 +539,7 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <a href="#servicios">Servicios</a>
 <a href="#nosotros">Por qué PBA</a>
 <a href="#metodo">Metodología</a>
+<a href="#plataformas">Plataformas</a>
 <a class="solo-movil" href="https://portal.pbacol.com">Portal de clientes</a>
 <a href="#contacto">Contacto</a>
 </nav>
@@ -483,6 +589,29 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 </video>
 <figcaption>Conozca la plataforma y el informe en poco más de un minuto. Empresa y cifras de ejemplo.</figcaption>
 </figure>
+<div class="plataformas" id="plataformas" aria-label="Plataformas PBA">
+<article class="plataforma">
+<img class="plataforma-img" src="img/plataforma-manager.webp" width="868" height="489" loading="lazy" alt="Pantalla de inicio de PBA Manager con el estado de la contabilidad del mes">
+<div class="plataforma-body">
+<span class="eyebrow">Clientes y equipo PBA</span>
+<h3>PBA Manager</h3>
+<div class="plataforma-usos">
+<div><h4>Para el cliente</h4><p>Acceso privado para consultar el estado de la contabilidad, los documentos y los próximos vencimientos de su empresa. Permite, además, presentar solicitudes a nuestro equipo.</p></div>
+<div><h4>Para el equipo PBA</h4><p>Centro de operaciones de la firma. Reúne la gestión de tareas, el seguimiento mensual, los documentos, las obligaciones tributarias y los informes de cada empresa.</p></div>
+</div>
+<a class="btn" href="https://portal.pbacol.com">Ingresar <span class="arrow">↗</span></a>
+</div>
+</article>
+<article class="plataforma">
+<img class="plataforma-img" src="img/plataforma-calendar.webp" width="800" height="500" loading="lazy" alt="Pantalla de acceso de PBA Calendar">
+<div class="plataforma-body">
+<span class="eyebrow">Para contadores</span>
+<h3>PBA Calendar</h3>
+<p>Control de vencimientos tributarios de todos sus clientes, con avisos automáticos 7 días y 1 día antes.</p>
+<a class="btn btn-outline" href="https://calendar.pbacol.com">Ingresar <span class="arrow">↗</span></a>
+</div>
+</article>
+</div>
 </div>
 </section>
 <section class="services-editorial" id="servicios">
@@ -562,6 +691,7 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <p>Compártanos su necesidad y el contexto de su empresa. Le responderemos para definir si podemos ayudarle y cuál sería el siguiente paso.</p>
 <div class="contact-detail"><small>Ubicación</small><strong>Barranquilla, Colombia</strong><p>Atención a empresas en Colombia.</p></div>
 <div class="contact-detail"><small>Contacto directo</small><strong>Conversemos por WhatsApp</strong><p class="wa-lista"><a href="https://wa.me/573169808885?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20PBA." target="_blank" rel="noopener">316 980 8885</a><a href="https://wa.me/573116719334?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20PBA." target="_blank" rel="noopener">311 671 9334</a></p></div>
+<div class="contact-detail"><small>Correo</small><strong><a href="mailto:contacto@pbacol.com" style="color:inherit;text-decoration:none">contacto@pbacol.com</a></strong></div>
 </div>
 <form class="contact-form" id="contactForm">
 <div class="form-row">
@@ -591,11 +721,12 @@ h1,h2,h3{font-weight:600 !important;letter-spacing:-.02em !important;line-height
 <p>Estrategia, finanzas y crecimiento para empresas que buscan avanzar con claridad y confianza.</p>
 </div>
 <nav aria-label="Enlaces del pie de página" class="footer-links">
-<a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Por qué PBA</a><a href="#metodo">Cómo trabajamos</a><a href="https://portal.pbacol.com">Portal de clientes</a><a href="#contacto">Contacto</a>
+<a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Por qué PBA</a><a href="#metodo">Cómo trabajamos</a><a href="#plataformas">Plataformas</a><a href="contadores-en-colombia.html">Atención en todo el país</a><a href="https://portal.pbacol.com">Portal de clientes</a><a href="#contacto">Contacto</a>
 </nav>
 </div>
 <div class="container footer-bottom">
 <span>© <span id="year"></span> Pernet Business Advisors. Todos los derechos reservados.</span>
+<span>NIT 901.980.249-9</span>
 <span>Barranquilla · Colombia</span>
 </div>
 </footer>
